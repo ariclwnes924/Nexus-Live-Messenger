@@ -23,8 +23,9 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
-      - name: Instalar dependências e preparar Android
+      - name: Limpar node_modules e instalar
         run: |
+          rm -rf node_modules
           npm install
           if [ ! -d "android" ]; then
             npx cap add android
@@ -34,10 +35,11 @@ jobs:
       - name: Gerar APK
         run: |
           cd android
+          sed -i 's/\r$//' gradlew
           chmod +x gradlew
           ./gradlew assembleDebug
 
-      - name: Disponibilizar APK para download
+      - name: Disponibilizar APK
         uses: actions/upload-artifact@v5
         with:
           name: Nexus-Live-Messenger-APK
