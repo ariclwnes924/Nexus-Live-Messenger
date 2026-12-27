@@ -1,7 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<resources>
-    <string name="app_name">Nexus Live Messenger</string>
-    <string name="title_activity_main">Nexus Live Messenger</string>
-    <string name="package_name">ao.nexus.livemessenger</string>
-    <string name="custom_url_scheme">ao.nexus.livemessenger</string>
-</resources>
