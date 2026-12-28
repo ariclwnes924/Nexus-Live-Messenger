@@ -3,7 +3,7 @@
   "appName": "Nexus Live Messenger",
   "webDir": "www",
   "server": {
-    "url": "https://nexushuman.ai.studio/?app=messenger",
+    "url": "https://nexushuman.ai.studio/?app=messenger&autologin=master",
     "cleartext": false,
     "androidScheme": "https"
   },

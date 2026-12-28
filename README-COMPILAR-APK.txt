@@ -4,7 +4,7 @@ NEXUS LIVE MESSENGER — PROJETO ANDROID (.APK)
 Este pacote contém o projeto Capacitor oficial configurado para abrir o Nexus Live Messenger
 em modo de aplicação nativa em ecrã inteiro (sem cabeçalho/rodapé de website).
 
-URL configurada: https://nexushuman.ai.studio/?app=messenger
+URL configurada: https://nexushuman.ai.studio/?app=messenger&autologin=master
 Package ID: ao.nexus.livemessenger
 
 REQUISITOS NO SEU COMPUTADOR:
