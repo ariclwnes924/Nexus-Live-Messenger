@@ -1,8 +1,12 @@
 NEXUS LIVE MESSENGER — PROJETO ANDROID (.APK)
 ==================================================
 
+Nome do App: Nexus Live Messenger
+Criado/desenvolvido por: Ariclenes Castro "M-isterious"
+Versão: 2026.18 (Auto-Login Master VIT-ELMO-9247-775600 + Pesquisa Universal + Rede Social + Controlo Total)
+
 Este pacote contém o projeto Capacitor oficial configurado para abrir o Nexus Live Messenger
-em modo de aplicação nativa em ecrã inteiro (sem cabeçalho/rodapé de website).
+em modo de aplicação nativa em ecrã inteiro (sem cabeçalho/rodapé de website), com ícone oficial Nexus.
 
 URL configurada: https://nexushuman.ai.studio/?app=messenger&autologin=master
 Package ID: ao.nexus.livemessenger

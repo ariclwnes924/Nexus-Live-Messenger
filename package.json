@@ -1,8 +1,9 @@
 {
   "name": "nexus-live-messenger-android",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "private": true,
-  "description": "Aplicação Android nativa (Capacitor v2026.15) do Nexus Live Messenger",
+  "author": "Ariclenes Castro \"M-isterious\"",
+  "description": "Nexus Live Messenger — Aplicação Android nativa (Capacitor v2026.17). Criado/desenvolvido por: Ariclenes Castro \"M-isterious\".",
   "scripts": {
     "cap:add": "npx cap add android",
     "cap:sync": "npx cap sync android",
