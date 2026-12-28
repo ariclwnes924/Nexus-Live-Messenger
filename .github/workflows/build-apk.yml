@@ -1,4 +1,5 @@
 name: Compilar APK Nexus Live Messenger
+
 on:
   workflow_dispatch:
   push:
@@ -10,33 +11,44 @@ jobs:
     defaults:
       run:
         working-directory: .
+
     steps:
       - name: Descarregar repositório
         uses: actions/checkout@v4
+
       - name: Configurar Node.js 20
         uses: actions/setup-node@v4
         with:
           node-version: '20'
+          cache: 'npm'
+
       - name: Configurar Java 17 (Temurin)
         uses: actions/setup-java@v4
         with:
           distribution: 'temurin'
           java-version: '17'
+
       - name: Configurar Android SDK
         uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
+          accept-android-sdk-licenses: true
+          log-accepted-android-sdk-licenses: false
+
       - name: Instalar dependências Capacitor
         run: npm install
+
       - name: Gerar e sincronizar projeto Android (Nexus Live Messenger)
         run: |
           if [ ! -d "android" ]; then npx cap add android; fi
           npx cap sync android
-      - name: Aceitar licenças Android SDK
-        run: yes | sdkmanager --licenses || true
+
       - name: Compilar APK Debug
         run: |
           cd android
           chmod +x gradlew
           ./gradlew assembleDebug --no-daemon --stacktrace
+
       - name: Publicar Nexus-Live-Messenger.apk
         uses: actions/upload-artifact@v4
         with:
