@@ -1,0 +1,25 @@
+{
+  "appId": "ao.nexus.livemessenger",
+  "appName": "Nexus Live Messenger",
+  "webDir": "www",
+  "server": {
+    "url": "https://nexushuman.ai.studio/?app=messenger&autologin=master",
+    "cleartext": false,
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#071526",
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "StatusBar": {
+      "style": "LIGHT",
+      "backgroundColor": "#0C4A6E"
+    },
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "backgroundColor": "#071526",
+      "showSpinner": false
+    }
+  }
+}
